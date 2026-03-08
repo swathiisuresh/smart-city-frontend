@@ -1,0 +1,1 @@
+export const SERVER_URL = "https://smart-city-backend-1-vi9v.onrender.com";

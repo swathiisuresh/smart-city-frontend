@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure there is no 'body' background set here with !important */
